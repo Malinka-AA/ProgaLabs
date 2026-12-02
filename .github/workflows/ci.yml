@@ -18,6 +18,16 @@ jobs:
         with:
           dotnet-version: '9.0.x'
 
+      - name: Diagnostics
+        run: |
+          dotnet --version
+          pwd
+          git rev-parse HEAD
+          git ls-files
+          ls -la
+          ls -la LabApp.Tests
+          cat Lab02.slnx
+
       - name: Restore dependencies
         run: dotnet restore
 
