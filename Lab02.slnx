@@ -1,5 +1,5 @@
 <Solution>
   <Folder Name="/Элементы решения/" />
-  <Project Path="LabApp.Tests/LabApp.Tests.csproj" />
+  <Project Path="LAbApp.Tests/LabApp.Tests.csproj" />
   <Project Path="LabApp/LabApp.csproj" />
 </Solution>

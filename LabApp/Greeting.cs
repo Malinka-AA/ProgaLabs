@@ -8,7 +8,6 @@ public static class Greeting
 {
     public static string Hello()
     {
-        return "Hello CI/CD";
+        return "Hello CI/CD!";
     }
 }
-
