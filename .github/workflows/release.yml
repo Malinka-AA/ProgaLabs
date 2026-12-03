@@ -1,0 +1,39 @@
+name: Release
+
+on:
+  push:
+    tags:
+      - 'v*.*.*'
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v5
+
+      - name: Set up .NET
+        uses: actions/setup-dotnet@v5
+        with:
+          dotnet-version: '9.0.x'
+
+      - name: Run tests
+        run: dotnet test -c Release
+
+      - name: Publish project
+        run: dotnet publish LabApp/LabApp.csproj -c Release -o publish -p:UseAppHost=false
+
+      - name: Create archive
+        run: zip -r LabApp.zip publish/
+
+      - name: Create GitHub Release
+        uses: softprops/action-gh-release@v3
+        with:
+          name: Release ${{ github.ref_name }}
+          body: Автоматический релиз новой версии
+          files: LabApp.zip
+          fail_on_unmatched_files: true
