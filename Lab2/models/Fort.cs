@@ -13,6 +13,8 @@ public class Fort : Building, IAttacker
 
     public Fort(int id, string name, int x, int y, bool built, double damagequantity) : base(id, name, x, y, built)
     {
+        if (damagequantity <= 0)
+            throw new ArgumentException("Damage quantity cant be fewer than zero");
         DamageQuantity = damagequantity;
     }
 

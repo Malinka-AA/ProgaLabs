@@ -12,6 +12,8 @@ public class Archer : Unit, IAttacker, IMovable
     public double DamageQuantity { get; }
     public Archer (int id, string name, int x, int y, double health, double damageQuantity): base(id, name, x, y, health)
     {
+        if (damageQuantity <= 0)
+            throw new ArgumentException("Damage quantity cant be fewer than zero");
         DamageQuantity = damageQuantity;
     }
 
