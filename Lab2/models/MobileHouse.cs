@@ -15,7 +15,7 @@ public class MobileHouse : Building, IMovable
 
     public void Move(int newX, int newY)
     {
-        if (!IsBiult)
+        if (!IsBuilt)
             throw new InvalidOperationException("This house is not built yet.");
         X = newX;
         Y = newY;

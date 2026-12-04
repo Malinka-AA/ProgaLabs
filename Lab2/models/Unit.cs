@@ -13,6 +13,10 @@ public abstract class Unit : GameObject
 
     protected Unit(int id, string name, int x, int y, double hp) : base(id, name, x, y)
     {
+        if (hp < 0)
+        {
+            throw new ArgumentException("HP cannot be negative.");
+        }
         GetHP = hp;
     }
 

@@ -10,7 +10,7 @@ namespace Lab2.models;
 public class Archer : Unit, IAttacker, IMovable
 {
     public double DamageQuantity { get; }
-    public Archer (int id, string name, int x, int y, int health, double damageQuantity): base(id, name, x, y, health)
+    public Archer (int id, string name, int x, int y, double health, double damageQuantity): base(id, name, x, y, health)
     {
         DamageQuantity = damageQuantity;
     }

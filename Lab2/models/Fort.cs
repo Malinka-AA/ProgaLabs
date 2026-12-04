@@ -18,7 +18,7 @@ public class Fort : Building, IAttacker
 
     public void Attack(Unit target)
     {
-        if (!IsBiult)
+        if (!IsBuilt)
             throw new InvalidOperationException("This fort is not built yet.");
 
         if (!target.IsAlive)
