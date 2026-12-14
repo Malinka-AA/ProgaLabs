@@ -3,6 +3,18 @@
   "WorkspaceRootPath": "C:\\Users\\User\\ProgaLabs\\Lab2\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{C9C2CFDC-82A8-4B85-83B1-BFB7EE5CC1CD}|Lab2.csproj|c:\\users\\user\\progalabs\\lab2\\models\\unit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C9C2CFDC-82A8-4B85-83B1-BFB7EE5CC1CD}|Lab2.csproj|solutionrelative:models\\unit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C9C2CFDC-82A8-4B85-83B1-BFB7EE5CC1CD}|Lab2.csproj|c:\\users\\user\\progalabs\\lab2\\models\\archer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C9C2CFDC-82A8-4B85-83B1-BFB7EE5CC1CD}|Lab2.csproj|solutionrelative:models\\archer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C9C2CFDC-82A8-4B85-83B1-BFB7EE5CC1CD}|Lab2.csproj|c:\\users\\user\\progalabs\\lab2\\models\\gameobject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C9C2CFDC-82A8-4B85-83B1-BFB7EE5CC1CD}|Lab2.csproj|solutionrelative:models\\gameobject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{C9C2CFDC-82A8-4B85-83B1-BFB7EE5CC1CD}|Lab2.csproj|c:\\users\\user\\progalabs\\lab2\\models\\building.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{C9C2CFDC-82A8-4B85-83B1-BFB7EE5CC1CD}|Lab2.csproj|solutionrelative:models\\building.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -11,20 +23,8 @@
       "RelativeMoniker": "D:0:0:{C9C2CFDC-82A8-4B85-83B1-BFB7EE5CC1CD}|Lab2.csproj|solutionrelative:models\\fort.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{C9C2CFDC-82A8-4B85-83B1-BFB7EE5CC1CD}|Lab2.csproj|c:\\users\\user\\progalabs\\lab2\\models\\archer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C9C2CFDC-82A8-4B85-83B1-BFB7EE5CC1CD}|Lab2.csproj|solutionrelative:models\\archer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{C9C2CFDC-82A8-4B85-83B1-BFB7EE5CC1CD}|Lab2.csproj|c:\\users\\user\\progalabs\\lab2\\models\\mobilehouse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{C9C2CFDC-82A8-4B85-83B1-BFB7EE5CC1CD}|Lab2.csproj|solutionrelative:models\\mobilehouse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C9C2CFDC-82A8-4B85-83B1-BFB7EE5CC1CD}|Lab2.csproj|c:\\users\\user\\progalabs\\lab2\\models\\unit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C9C2CFDC-82A8-4B85-83B1-BFB7EE5CC1CD}|Lab2.csproj|solutionrelative:models\\unit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C9C2CFDC-82A8-4B85-83B1-BFB7EE5CC1CD}|Lab2.csproj|c:\\users\\user\\progalabs\\lab2\\models\\gameobject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C9C2CFDC-82A8-4B85-83B1-BFB7EE5CC1CD}|Lab2.csproj|solutionrelative:models\\gameobject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{C9C2CFDC-82A8-4B85-83B1-BFB7EE5CC1CD}|Lab2.csproj|c:\\users\\user\\progalabs\\lab2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -38,7 +38,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 5,
+          "SelectedChildIndex": 6,
           "Children": [
             {
               "$type": "Bookmark",
@@ -50,7 +50,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 5,
               "Title": "MobileHouse.cs",
               "DocumentMoniker": "C:\\Users\\User\\ProgaLabs\\Lab2\\models\\MobileHouse.cs",
               "RelativeDocumentMoniker": "models\\MobileHouse.cs",
@@ -58,25 +58,24 @@
               "RelativeToolTip": "models\\MobileHouse.cs",
               "ViewState": "AgIAAAIAAAAAAAAAAAAmwAsAAABBAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-04T13:29:56.047Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-04T13:29:56.047Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 1,
               "Title": "Archer.cs",
               "DocumentMoniker": "C:\\Users\\User\\ProgaLabs\\Lab2\\models\\Archer.cs",
               "RelativeDocumentMoniker": "models\\Archer.cs",
               "ToolTip": "C:\\Users\\User\\ProgaLabs\\Lab2\\models\\Archer.cs",
               "RelativeToolTip": "models\\Archer.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA4AAAAIAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-04T13:28:43.493Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 4,
               "Title": "Fort.cs",
               "DocumentMoniker": "C:\\Users\\User\\ProgaLabs\\Lab2\\models\\Fort.cs",
               "RelativeDocumentMoniker": "models\\Fort.cs",
@@ -84,12 +83,11 @@
               "RelativeToolTip": "models\\Fort.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAnAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-04T13:23:53.404Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-04T13:23:53.404Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 3,
               "Title": "Building.cs",
               "DocumentMoniker": "C:\\Users\\User\\ProgaLabs\\Lab2\\models\\Building.cs",
               "RelativeDocumentMoniker": "models\\Building.cs",
@@ -102,27 +100,29 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 0,
               "Title": "Unit.cs",
               "DocumentMoniker": "C:\\Users\\User\\ProgaLabs\\Lab2\\models\\Unit.cs",
               "RelativeDocumentMoniker": "models\\Unit.cs",
               "ToolTip": "C:\\Users\\User\\ProgaLabs\\Lab2\\models\\Unit.cs",
               "RelativeToolTip": "models\\Unit.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAABAAAAAJAAAAAAAAAA==",
+              "ViewState": "AgIAAAoAAAAAAAAAAAA1wBgAAAAXAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-04T12:22:45.697Z"
+              "WhenOpened": "2026-12-04T12:22:45.697Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 2,
               "Title": "GameObject.cs",
               "DocumentMoniker": "C:\\Users\\User\\ProgaLabs\\Lab2\\models\\GameObject.cs",
               "RelativeDocumentMoniker": "models\\GameObject.cs",
               "ToolTip": "C:\\Users\\User\\ProgaLabs\\Lab2\\models\\GameObject.cs",
               "RelativeToolTip": "models\\GameObject.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAWAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-04T12:11:07.967Z"
+              "WhenOpened": "2026-12-04T12:11:07.967Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",

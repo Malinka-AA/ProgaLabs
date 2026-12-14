@@ -14,6 +14,8 @@ public abstract class GameObject
     public int Y { get; protected set;}
     protected GameObject(int id, string name, int x, int y)
     {
+        if (id <= 0) 
+            throw new ArgumentException("Id must be positive.");
         Id = id;
         Name = name;
         X = x;
